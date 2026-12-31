@@ -1,5 +1,5 @@
 # hadolint global ignore=DL3013,DL3018
-FROM --platform=$BUILDPLATFORM python:3.14-alpine3.24
+FROM --platform=$BUILDPLATFORM python:3.15-alpine3.24
 
 # For multi-platform build
 ARG BUILDPLATFORM

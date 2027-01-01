@@ -21,7 +21,7 @@ jobs:
     - name: Scan issue or pull request for profanity
       # Conditionally run the step if the actor isn't a bot
       if: ${{ github.event.sender.type != 'Bot' }}
-      uses: IEvangelist/profanity-filter@96fb7c017b3219ea65c6a7ca70e5aed3ce5b4d7d # v13.4.6.2
+      uses: IEvangelist/profanity-filter@db9db666eca0125db04f739f6c72092e1cc8c47b # v17.0.1.0
       id: profanity-filter
       with:
         token: ${{ secrets.GITHUB_TOKEN }}

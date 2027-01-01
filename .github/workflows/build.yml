@@ -72,7 +72,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Get package IDs for delete
         id: get-ids-for-delete
-        uses: Netcracker/get-package-ids@v0.0.1
+        uses: Netcracker/get-package-ids@v0.0.2
         with:
           component-name: ${{ matrix.component.name }}
           component-tag: ${{ steps.meta.outputs.tags }}

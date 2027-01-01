@@ -2,6 +2,6 @@ cachetools==7.2.0
 PyYAML==6.0.5
 certifi==2026.11.20
 kubernetes==36.0.3
-jsonpath-ng==1.8.0
+jsonpath-ng==1.18.0
 pyasn1==0.6.5
 urllib3~=2.8.0
